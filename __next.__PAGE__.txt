@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"static/chunks/197-b4eb1932020e55e9.js"
+3:"static/chunks/app/layout-f79a069137046b17.js"
+4:"LanguageProvider"
+5:I[660,["197","$2","177","$3"],"$4"]
+6:"LocalContentProvider"
+7:I[2558,["197","$2","177","$3"],"$6"]
+8:I[2483,[],""]
+9:I[7631,[],""]
+d:"static/chunks/120-db80bc8e24007a1f.js"
+e:"static/chunks/app/page-d34772863734c7a0.js"
+f:I[1670,["120","$d","197","$2","974","$e"],"default"]
+13:"ViewportBoundary"
+14:I[4090,[],"$13"]
+15:"MetadataBoundary"
+16:I[4090,[],"$15"]
+17:"$Sreact.suspense"
+:HL["/_next/static/css/c81ba26912aaf51e.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"initialProjects":[{"file":"/library/previews/poster-704e75e08318435817da6a8a.webp","name":"春节系列","type":"海报 / 品牌海报","year":"2026","slug":"poster-369caca0efa0d2dd2b94f4fe"},{"file":"/library/previews/poster-3cd5cc64e3fa1eaf23471547.webp","name":"寒露","type":"海报 / 品牌海报","year":"2026","slug":"poster-e6f51eaaa3c7a3326af10215"},{"file":"/library/previews/poster-b9314ac8b9fdba314ef151ff.webp","name":"端午节","type":"海报 / 品牌海报","year":"2026","slug":"poster-2e3b5f5aa55f6863d78c3b06"},{"file":"/library/previews/studio-blue-b3e679c99e98d5c2.webp","name":"牧小融 · 品牌角色设计","type":"海报 / 品牌 IP","year":"2026","slug":"studio-blue"},{"file":"/library/previews/studio-moon-b3ebd6b4a1dbdfb6.webp","name":"中秋集赞 · 活动主视觉","type":"海报 / 节日营销","year":"2026","slug":"studio-moon"},{"file":"/library/previews/studio-water-aaa760ff56562c84.webp","name":"旅卫康 · 水滴精灵","type":"海报 / 品牌 IP","year":"2026","slug":"studio-water"},{"file":"/library/previews/poster-377ccaf087b56e3f4fd7343e.webp","name":"中秋","type":"海报 / 品牌海报","year":"2026","slug":"poster-8caa260dac1c13868c173f37"},{"file":"/library/previews/poster-ffe224dd63bf3687f4d7a202.webp","name":"白露","type":"海报 / 品牌海报","year":"2026","slug":"poster-204acecca328582b461481f6"},{"file":"/library/previews/poster-65ad5ab591f8b936d50e5940.webp","name":"立秋","type":"海报 / 品牌海报","year":"2026","slug":"poster-615fda887634ae4f0016f8ca"},{"file":"/library/previews/poster-a6e4a0d20e2b2c425012478b.webp","name":"小满","type":"海报 / 品牌海报","year":"2026","slug":"poster-207f60d3539348d63b90e1a3"},{"file":"/library/previews/poster-5e89e38eed723957fb94d9e2.webp","name":"七夕节","type":"海报 / 品牌海报","year":"2026","slug":"poster-d3d26b28feb076b1ff0a3089"},{"file":"/library/previews/poster-4cc4b45e1240a911f458bc5f.webp","name":"小暑","type":"海报 / 品牌海报","year":"2026","slug":"poster-92ecfee8a42e48a4cc3ae59b"},{"file":"/library/previews/poster-db813a9fcd39552dcf18577c.webp","name":"国庆","type":"海报 / 品牌海报","year":"2026","slug":"poster-b53210397f67ba1d3ed71985"},{"file":"/library/previews/poster-98a0fb228f1316e4d2543ec3.webp","name":"春分","type":"海报 / 品牌海报","year":"2026","slug":"poster-35c816f4314f28808fa5b34d"},{"file":"/library/previews/poster-8a4b538cbc0ea5a4d8b2e1dd.webp","name":"谷雨","type":"海报 / 品牌海报","year":"2026","slug":"poster-b644b22d07f0a848f40b9017"},{"file":"/library/previews/studio-green-123347b40e22e70f.webp","name":"薪膳坊 · 健康生活","type":"海报 / 小程序视觉","year":"2025","slug":"studio-green"},{"file":"/library/previews/studio-wine-4a5f5b6a8866633f.webp","name":"西班牙红酒 · 产品影像","type":"海报 / 电商视觉","year":"2024","slug":"studio-wine"},{"file":"/library/previews/studio-field-a6d4abff44dfd120.webp","name":"小牛的旅行 · 场景插画","type":"海报 / 品牌 IP","year":"2025","slug":"studio-field"}],"channels":[{"zh":"小红书","en":"RedNote","id":"redbook","url":"https://xhslink.com/o/85nTSVOGTwi"},{"zh":"抖音","en":"Douyin","id":"douyin","url":"https://v.douyin.com/ZZT6usAY-2g/"},{"zh":"快手","en":"Kuaishou","id":"kuaishou","url":"https://v.kuaishou.com/7al3ioh2"}]}],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$b"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c81ba26912aaf51e.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L5",null,{"children":["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"董杰 · 视觉设计作品集 | Dong Jie"}],["$","meta","1",{"name":"description","content":"董杰的品牌海报、角色设计、电商视觉与 AI 影像作品集。"}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$b"}},"a":"$@19","u":"$@1a","b":"NwP7_MijZjtPKXzqCXoFk"}
+1b:I[4090,[],"OutletBoundary"]
+:HL["/_next/static/css/c34f92abc4029c66.css","style"]
+10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c34f92abc4029c66.css","precedence":"next"}]
+11:["$","$L1b",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+b:300
+1c:null
+1a:true
+b:C
+19:0
+a:"$undefined"
+18:"$undefined"
+12:"$undefined"
