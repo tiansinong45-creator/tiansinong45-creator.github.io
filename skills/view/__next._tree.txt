@@ -1,5 +1,5 @@
-:HL["/_next/static/css/735b2ac87f1ecf9d.css","style"]
+:HL["/_next/static/css/0f56488cd47f6dff.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"view","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"skills","h":96,"c":"$Q2"}]]
-0:{"b":"vdJYb00TdNFr8dKxxewEc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MV_oyrikoCOLJIC62LHHN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
