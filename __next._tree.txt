@@ -1,4 +1,4 @@
 :HL["/_next/static/css/0f56488cd47f6dff.css","style"]
 :HL["/_next/static/css/4d59efedf4eed29b.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"MV_oyrikoCOLJIC62LHHN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"pWBecRGMjZ7-RPNTdOf1_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
